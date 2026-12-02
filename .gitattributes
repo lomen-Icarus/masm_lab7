@@ -1,0 +1,4 @@
+*.asm -text
+*.lst -text
+*.cpp -text
+*.docx binary
