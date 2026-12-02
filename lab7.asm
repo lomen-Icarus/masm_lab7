@@ -5,14 +5,14 @@
 ExitProcess PROTO, dwExitCode:DWORD
 
 .data
-valX     DQ 2.0
-valM     DQ 0.5
-minusOne DQ -1.0
-three    DQ 3.0
-five     DQ 5.0
-thousand DQ 1000.0
-fx       DQ ?
-res      DQ 0.0
+valX     REAL8 2.0
+valM     REAL8 0.5
+minusOne REAL8 -1.0
+three    REAL8 3.0
+five     REAL8 5.0
+thousand REAL8 1000.0
+fx       REAL8 ?
+res      REAL8 0.0
 resInt   DD 0
 
 .code
