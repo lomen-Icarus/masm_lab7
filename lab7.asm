@@ -10,10 +10,8 @@ valM     REAL8 0.5
 minusOne REAL8 -1.0
 three    REAL8 3.0
 five     REAL8 5.0
-thousand REAL8 1000.0
 fx       REAL8 ?
 res      REAL8 0.0
-resInt   DD 0
 
 .code
 calc_j PROC
@@ -72,8 +70,5 @@ calc_j ENDP
 
 main:
   call calc_j
-  fld res
-  fmul thousand
-  fistp resInt
-  INVOKE ExitProcess, resInt
+  INVOKE ExitProcess, 0
 END main
